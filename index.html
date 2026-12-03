@@ -1,0 +1,1357 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩股市开盘下跌_日经225指数行情_韩国KOSPI指数走势</title>
+<meta name="description" content="日韩股市开盘下跌频道聚焦东京与首尔两大市场开盘表现，提供日经225成分股、KOSPI权重股、汇率与外资流向等具体条目，适合关注亚太盘前与跨市场联动的投资者查阅。">
+<meta name="keywords" content="日经225指数,韩国KOSPI指数,东京证券交易所,首尔交易所,亚太盘前">
+<style>
+:root{
+  --ink:#0f1720;
+  --ink-2:#2b3a48;
+  --ink-3:#5b6b7a;
+  --line:#e2e8ee;
+  --line-2:#eef3f7;
+  --bg:#f5f7fa;
+  --panel:#ffffff;
+  --brand:#0b3a6f;
+  --brand-2:#1667b8;
+  --brand-soft:#e8f1fb;
+  --up:#c0392b;
+  --down:#1d7a4c;
+  --accent:#c8963e;
+  --radius:12px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(15,23,32,.06),0 8px 24px rgba(15,23,32,.06);
+  --shadow-s:0 1px 2px rgba(15,23,32,.06);
+  --maxw:1320px;
+  --ann-h:38px;
+  --head-h:66px;
+  --offset:calc(var(--ann-h) + var(--head-h) + 12px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.32;font-weight:700}
+p{margin:0}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ===== 吸顶公告条 ===== */
+.ann{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#0b3a6f,#155a9e 60%,#1667b8);
+  color:#eaf2fb;font-size:13px;
+  height:var(--ann-h);
+  display:flex;align-items:center;
+}
+.ann-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:14px;overflow:hidden;
+}
+.ann-tag{
+  flex:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:1px 9px;font-size:11.5px;letter-spacing:.5px;
+}
+.ann-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ann-text b{color:#ffd98a;font-weight:600}
+.ann-more{flex:none;margin-left:auto;color:#fff;font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.5)}
+.ann-more:hover{text-decoration:none;color:#ffd98a}
+
+/* ===== 吸顶页头 ===== */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.head-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:.3px;color:var(--brand);white-space:nowrap}
+.brand-name:hover{text-decoration:none}
+.nav{display:flex;gap:4px;flex:1;min-width:0;overflow:hidden}
+.nav a{
+  font-size:14px;color:var(--ink-2);padding:7px 11px;border-radius:var(--radius-s);
+  white-space:nowrap;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fbfcfd;border-radius:999px;
+  padding:5px 6px 5px 13px;width:210px;
+}
+.search input{
+  border:0;background:transparent;outline:none;font-size:13.5px;width:100%;color:var(--ink);
+}
+.search input::placeholder{color:#9aa8b5}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:4px 11px;font-size:12.5px;line-height:1.5;
+}
+.search button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:var(--radius-s);
+  width:38px;height:34px;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:16px;height:2px;background:var(--ink-2);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:16px;height:2px;background:var(--ink-2);
+}
+.burger span::before{top:-5px}
+.burger span::after{top:5px}
+
+/* ===== 通用容器 ===== */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:34px 0;scroll-margin-top:var(--offset)}
+.section + .section{border-top:1px solid var(--line-2)}
+.sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{font-size:21px;letter-spacing:.2px}
+.sec-head .kicker{
+  font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:3px;
+}
+.sec-desc{font-size:13.5px;color:var(--ink-3);flex:1;min-width:200px}
+.sec-link{font-size:13px;font-weight:600;flex:none}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(900px 320px at 82% -10%,rgba(22,103,184,.16),transparent 70%),
+    radial-gradient(700px 260px at 8% 0%,rgba(200,150,62,.13),transparent 70%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:38px 20px 42px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;
+  color:var(--brand);background:var(--brand-soft);border:1px solid #cfe1f5;
+  border-radius:999px;padding:4px 12px;margin-bottom:16px;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--up);display:block}
+h1{font-size:38px;letter-spacing:-.5px;color:var(--brand);margin-bottom:14px}
+.hero-lead{font-size:15.5px;color:var(--ink-2);max-width:560px;margin-bottom:20px}
+.hero-lead b{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;
+  padding:9px 18px;border-radius:999px;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-s)}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hstat b{display:block;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
+.hstat span{font-size:12.5px;color:var(--ink-3)}
+.hstat b.down{color:var(--down)}
+.hstat b.up{color:var(--up)}
+
+/* 首屏视觉 */
+.hero-visual{
+  background:linear-gradient(165deg,#0b3a6f,#123f6f 45%,#0a2e56);
+  border-radius:18px;padding:20px 20px 16px;color:#dbe8f6;
+  box-shadow:0 24px 48px -24px rgba(11,58,111,.55);
+  position:relative;overflow:hidden;
+}
+.hero-visual::after{
+  content:"";position:absolute;inset:auto -40px -60px auto;width:200px;height:200px;
+  background:radial-gradient(circle,rgba(200,150,62,.35),transparent 65%);pointer-events:none;
+}
+.hv-top{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;color:#9fc0e2;margin-bottom:6px}
+.hv-quote{display:flex;align-items:flex-end;gap:12px;margin-bottom:2px}
+.hv-quote strong{font-size:30px;letter-spacing:-1px;color:#fff;font-variant-numeric:tabular-nums;line-height:1.1}
+.hv-quote em{font-style:normal;font-size:14px;font-weight:600;color:#ff9a8a;font-variant-numeric:tabular-nums}
+.hv-sub{font-size:12px;color:#8fb2d6;margin-bottom:14px}
+.hv-chart{width:100%;height:96px;display:block;margin-bottom:12px}
+.hv-rows{display:grid;gap:7px;font-size:12.5px}
+.hv-row{display:flex;justify-content:space-between;padding-top:7px;border-top:1px solid rgba(255,255,255,.12)}
+.hv-row span{color:#a8c4e0}
+.hv-row b{color:#fff;font-variant-numeric:tabular-nums;font-weight:600}
+.hv-row b.d{color:#8fe0b0}
+
+/* ===== 三栏门户 ===== */
+.portal{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:grid;grid-template-columns:180px minmax(0,1fr) 258px;gap:26px;
+}
+.channels{
+  position:sticky;top:var(--offset);align-self:start;padding:22px 0 30px;
+}
+.channels h2{font-size:13px;letter-spacing:1.2px;color:var(--ink-3);margin-bottom:10px;font-weight:700}
+.ch-list{display:grid;gap:2px}
+.ch-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;color:var(--ink-2);padding:8px 11px;border-radius:var(--radius-s);
+  border-left:2px solid transparent;
+}
+.ch-list a:hover{background:#fff;border-left-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.ch-list a i{font-style:normal;font-size:11.5px;color:#9aa8b5;font-variant-numeric:tabular-nums}
+.ch-note{
+  margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:12px 13px;font-size:12.5px;color:var(--ink-3);line-height:1.65;
+}
+.ch-note b{color:var(--ink);display:block;margin-bottom:3px;font-size:13px}
+
+.aside{position:sticky;top:var(--offset);align-self:start;padding:22px 0 30px;display:grid;gap:16px}
+.card-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 13px;box-shadow:var(--shadow-s)}
+.card-panel h3{font-size:14px;margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.card-panel h3::before{content:"";width:3px;height:13px;background:var(--accent);border-radius:2px}
+.rank-list{display:grid;gap:1px}
+.rank-list li{display:flex;gap:9px;align-items:baseline;padding:6px 0;font-size:13px;border-bottom:1px dashed var(--line-2)}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .no{
+  flex:none;width:17px;font-size:11.5px;font-weight:700;color:#a9b7c4;font-variant-numeric:tabular-nums;
+}
+.rank-list li:nth-child(1) .no,.rank-list li:nth-child(2) .no,.rank-list li:nth-child(3) .no{color:var(--accent)}
+.rank-list a{color:var(--ink-2);line-height:1.5}
+.rank-list a:hover{color:var(--brand)}
+.rank-list .pct{margin-left:auto;flex:none;font-size:11.5px;color:var(--down);font-variant-numeric:tabular-nums}
+.mini-list{display:grid;gap:9px}
+.mini-list li{font-size:12.8px;line-height:1.6;color:var(--ink-2);padding-left:11px;position:relative}
+.mini-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:4px;height:4px;border-radius:50%;background:#b9c8d6;
+}
+.mini-list time{display:block;font-size:11.5px;color:#9aa8b5;font-variant-numeric:tabular-nums}
+
+main{min-width:0}
+
+/* ===== 概览 ===== */
+.overview{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-s);
+}
+.overview p{font-size:14.6px;color:var(--ink-2);margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview .hl{color:var(--brand);font-weight:600}
+.keyfacts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.kf{background:#f7fafd;border:1px solid var(--line-2);border-radius:var(--radius-s);padding:10px 12px}
+.kf b{display:block;font-size:16px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.kf b.d{color:var(--down)}
+.kf span{font-size:11.8px;color:var(--ink-3)}
+
+/* ===== 精选卡片 ===== */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.c-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;
+}
+.c-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#cfdce8}
+.c-thumb{position:relative;aspect-ratio:4/3;background:#e8eef4}
+.c-thumb img{width:100%;height:100%;object-fit:cover}
+.c-badge{
+  position:absolute;left:10px;top:10px;background:rgba(11,58,111,.92);color:#fff;
+  font-size:11.5px;padding:2px 9px;border-radius:999px;letter-spacing:.4px;
+}
+.c-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.c-body h3{font-size:15px;line-height:1.45}
+.c-body h3 a{color:var(--ink)}
+.c-body h3 a:hover{color:var(--brand);text-decoration:none}
+.c-tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11.5px;color:var(--ink-3);background:#f2f6fa;border:1px solid var(--line-2);
+  border-radius:4px;padding:1px 7px;line-height:1.6;
+}
+.c-desc{font-size:13px;color:var(--ink-3);line-height:1.7;flex:1}
+.c-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:12px;color:#8fa0af;border-top:1px solid var(--line-2);padding-top:8px;
+  font-variant-numeric:tabular-nums;
+}
+.c-meta .neg{color:var(--down);font-weight:600}
+.c-meta .pos{color:var(--up);font-weight:600}
+
+/* ===== 动态列表 ===== */
+.timeline{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.tl-item{
+  display:flex;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line-2);
+  align-items:flex-start;
+}
+.tl-item:last-child{border-bottom:0}
+.tl-item:hover{background:#fafcfe}
+.tl-time{
+  flex:none;width:76px;font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums;
+  padding-top:2px;
+}
+.tl-dot{flex:none;width:7px;height:7px;border-radius:50%;background:var(--brand-2);margin-top:9px}
+.tl-dot.d{background:var(--down)}
+.tl-dot.a{background:var(--accent)}
+.tl-main{min-width:0;flex:1}
+.tl-main b{font-size:14px;font-weight:600;color:var(--ink);display:block;line-height:1.5}
+.tl-main b a{color:inherit}
+.tl-main b a:hover{color:var(--brand);text-decoration:none}
+.tl-main p{font-size:13px;color:var(--ink-3);line-height:1.65;margin-top:2px}
+
+/* ===== 分类入口 ===== */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 15px;display:flex;flex-direction:column;gap:4px;transition:.16s;
+}
+.cat:hover{border-color:var(--brand-2);box-shadow:var(--shadow-s);text-decoration:none;transform:translateY(-1px)}
+.cat b{font-size:14.5px;color:var(--ink)}
+.cat span{font-size:12.2px;color:var(--ink-3);line-height:1.55}
+.cat em{font-style:normal;font-size:11.5px;color:var(--brand-2);margin-top:2px}
+
+/* 筛选条 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;
+}
+.filter-bar .lab{font-size:12.5px;color:var(--ink-3);margin-right:2px}
+.fbtn{
+  border:1px solid var(--line);background:#fbfcfd;color:var(--ink-2);
+  font-size:13px;padding:4px 13px;border-radius:999px;transition:.15s;
+}
+.fbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fbtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{
+  display:none;padding:18px;text-align:center;font-size:13.5px;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.on{display:block}
+.is-hidden{display:none !important}
+
+/* ===== 深度解析 ===== */
+.deepth{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 30px}
+.deepth h3{font-size:17px;margin:22px 0 9px;color:var(--brand)}
+.deepth h3:first-child{margin-top:0}
+.deepth p{font-size:14.6px;color:var(--ink-2);margin-bottom:11px}
+.deepth ul{margin:0 0 13px;display:grid;gap:7px}
+.deepth ul li{
+  font-size:14.3px;color:var(--ink-2);padding-left:16px;position:relative;line-height:1.7;
+}
+.deepth ul li::before{
+  content:"";position:absolute;left:2px;top:.66em;width:5px;height:5px;
+  border-radius:1px;background:var(--accent);
+}
+.deepth ul li b{color:var(--ink)}
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden;margin:14px 0 16px;
+  font-size:13.4px;
+}
+.compare > div{padding:11px 14px;border-bottom:1px solid var(--line-2)}
+.compare .ch{background:#f4f8fc;font-weight:700;font-size:13px;color:var(--brand)}
+.compare .ch:nth-child(2){border-left:1px solid var(--line)}
+.compare .cv:nth-child(odd){border-right:1px solid var(--line)}
+.compare .cv{color:var(--ink-2);line-height:1.65}
+.compare .cv:nth-last-child(-n+2){border-bottom:0}
+.pullquote{
+  border-left:3px solid var(--accent);background:#fdfaf3;padding:12px 16px;
+  font-size:14px;color:var(--ink-2);border-radius:0 var(--radius-s) var(--radius-s) 0;margin:0 0 14px;
+}
+
+/* ===== 消费路径 步骤 ===== */
+.steps{display:grid;gap:12px;counter-reset:st}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;
+}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  font-size:15px;font-weight:800;color:var(--brand);background:var(--brand-soft);
+  width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums;
+}
+.step h3{font-size:14.8px;margin-bottom:5px}
+.step p{font-size:13.6px;color:var(--ink-3);line-height:1.7}
+.step p b{color:var(--ink-2);font-weight:600}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:9px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+details[open]{border-color:#c9dbec;box-shadow:var(--shadow-s)}
+summary{
+  cursor:pointer;padding:13px 44px 13px 17px;font-size:14.4px;font-weight:600;
+  color:var(--ink);position:relative;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"";position:absolute;right:17px;top:50%;width:8px;height:8px;
+  border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);
+  transform:translateY(-70%) rotate(45deg);transition:.2s;
+}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+summary:hover{color:var(--brand)}
+details .ans{padding:0 17px 15px;font-size:13.9px;color:var(--ink-3);line-height:1.75}
+details .ans b{color:var(--ink-2)}
+
+/* ===== 评论 ===== */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:13px 15px;
+}
+.cmt-top{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;background:var(--brand-2);
+}
+.avatar.g{background:#7a8a99}
+.avatar.o{background:var(--accent)}
+.avatar.d{background:#1d7a4c}
+.avatar.r{background:#b8574a}
+.cmt-top b{font-size:13.2px;color:var(--ink)}
+.cmt-top time{margin-left:auto;font-size:11.5px;color:#9aa8b5;font-variant-numeric:tabular-nums}
+.cmt p{font-size:13.3px;color:var(--ink-2);line-height:1.72}
+.cmt-foot{margin-top:6px;font-size:11.5px;color:#9aa8b5}
+
+/* ===== 资讯 ===== */
+.news{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-item{
+  display:grid;grid-template-columns:126px minmax(0,1fr);gap:16px;padding:15px 18px;
+  border-bottom:1px solid var(--line-2);align-items:start;
+}
+.news-item:last-child{border-bottom:0}
+.news-item:hover{background:#fafcfe}
+.news-thumb{border-radius:var(--radius-s);overflow:hidden;aspect-ratio:3/2;background:#e8eef4}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-item h3{font-size:14.8px;line-height:1.5;margin-bottom:4px}
+.news-item h3 a{color:var(--ink)}
+.news-item h3 a:hover{color:var(--brand);text-decoration:none}
+.news-item p{font-size:13.2px;color:var(--ink-3);line-height:1.68}
+.news-item time{font-size:11.8px;color:#9aa8b5;font-variant-numeric:tabular-nums;display:inline-block;margin-top:5px}
+
+/* ===== 相关推荐 标签索引 ===== */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  display:inline-flex;align-items:baseline;gap:7px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:13.4px;color:var(--ink-2);transition:.15s;
+}
+.tag-index a:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.tag-index a em{font-style:normal;font-size:11.5px;color:#9aa8b5}
+
+/* ===== 可信度分层 ===== */
+.layer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.layer-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 16px;border-top:3px solid var(--brand-2);
+}
+.layer-card.l2{border-top-color:var(--accent)}
+.layer-card.l3{border-top-color:#9aa8b5}
+.layer-card h3{font-size:14.5px;margin-bottom:4px}
+.layer-card .lv{font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--brand-2);margin-bottom:7px;display:block}
+.layer-card.l2 .lv{color:#a97b2c}
+.layer-card.l3 .lv{color:#7d8c9a}
+.layer-card p{font-size:13.1px;color:var(--ink-3);line-height:1.7}
+.layer-card ul{margin-top:8px;display:grid;gap:4px}
+.layer-card ul li{font-size:12.6px;color:var(--ink-2);padding-left:12px;position:relative}
+.layer-card ul li::before{content:"";position:absolute;left:0;top:.66em;width:4px;height:4px;border-radius:50%;background:#c3d0dc}
+
+/* ===== 页尾 ===== */
+footer{background:#0b2237;color:#b8cadb;margin-top:40px;border-top:3px solid var(--brand-2)}
+.foot-inner{max-width:var(--maxw);margin:0 auto;padding:38px 20px 24px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:30px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.foot-brand .brand-name{color:#fff;font-size:17px}
+.foot-desc{font-size:13.2px;line-height:1.75;color:#93aac0;max-width:330px}
+.foot-col h4{font-size:13.5px;color:#fff;margin-bottom:10px;letter-spacing:.5px}
+.foot-col ul{display:grid;gap:6px}
+.foot-col a{font-size:13px;color:#a4bacd}
+.foot-col a:hover{color:#fff;text-decoration:none}
+.foot-bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:18px;font-size:12.2px;color:#7c93a8;line-height:1.7;
+}
+.foot-bottom .disc{max-width:720px}
+
+/* ===== 响应式 ===== */
+@media (max-width:1180px){
+  .portal{grid-template-columns:170px minmax(0,1fr) 236px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .keyfacts{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:1024px){
+  .nav{display:none}
+  .nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--head-h);
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 20px;
+    flex-wrap:wrap;gap:4px;box-shadow:var(--shadow);z-index:54;
+  }
+  .burger{display:flex}
+  .search{width:170px}
+  .portal{grid-template-columns:minmax(0,1fr) 260px}
+  .channels{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  h1{font-size:32px}
+  .deepth,.overview{padding:22px}
+  .layer{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  :root{--ann-h:36px;--head-h:60px}
+  .ann-inner{padding:0 14px;gap:9px}
+  .ann-more{display:none}
+  .wrap,.portal,.hero-inner,.head-inner,.foot-inner{padding-left:14px;padding-right:14px}
+  .head-inner{gap:12px}
+  .brand-name{font-size:16px}
+  .search{display:none}
+  .portal{grid-template-columns:1fr}
+  .aside{position:static;padding-top:0;grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .cmt-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:88px minmax(0,1fr);gap:12px;padding:13px 14px}
+  .compare{grid-template-columns:1fr}
+  .compare .ch:nth-child(2){border-left:0}
+  .compare .cv:nth-child(odd){border-right:0}
+  .compare .cv:nth-last-child(-n+2){border-bottom:1px solid var(--line-2)}
+  .compare .cv:last-child{border-bottom:0}
+  h1{font-size:27px}
+  .hero-inner{padding-top:26px;padding-bottom:30px}
+  .hero-stats{gap:18px}
+  .deepth,.overview{padding:18px 16px}
+  .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+  .tl-item{padding:12px 14px;gap:10px}
+  .tl-time{width:62px;font-size:11.5px}
+  .section{padding:26px 0}
+  .sec-head h2{font-size:19px}
+  .filter-bar{padding:9px 10px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="ann" role="region" aria-label="更新公告">
+  <div class="ann-inner">
+    <span class="ann-tag">盘前速递</span>
+    <span class="ann-text">11 月 25 日开盘：日经225低开 <b>1.42%</b> 报 37,846 点，KOSPI 低开 <b>1.18%</b>，半导体与汽车权重同步走弱</span>
+    <a class="ann-more" href="/#latest">全部动态 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="head-inner">
+    <a class="brand" href="/#top" aria-label="日韩股市开盘下跌 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="品牌图形：双市场折线标志">
+        <rect x="1" y="1" width="38" height="38" rx="10" fill="#0b3a6f"/>
+        <path d="M7 27h9v-8H7z" fill="#1667b8" opacity=".85"/>
+        <path d="M7 31h9v-2H7z" fill="#c8963e"/>
+        <polyline points="19,23 24,17 28,21 34,12" fill="none" stroke="#8fe0b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="34" cy="12" r="2.6" fill="#ff9a8a"/>
+      </svg>
+      <span class="brand-name">日韩股市开盘下跌</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="频道导航">
+      <a href="/#overview">市场概览</a>
+      <a href="/#picks">精选条目</a>
+      <a href="/#latest">最新动态</a>
+      <a href="/#categories">分类入口</a>
+      <a href="/#deepth">深度解析</a>
+      <a href="/#guide">消费路径</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">社区评论</a>
+      <a href="/#news">相关资讯</a>
+      <a href="/#related">相关推荐</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search" role="search">
+        <input id="q" type="search" placeholder="搜指数、权重股、板块" aria-label="站内搜索">
+        <button type="button" id="qbtn">查找</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-label="展开频道菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow"><i></i>亚太盘前 · 2026-11-25 08:42 更新</span>
+      <h1>日韩股市开盘下跌</h1>
+      <p class="hero-lead">东京与首尔两大市场今日同步低开：<b>日经225指数</b>报 37,846.20 点，较前一交易日下跌 546.8 点；<b>韩国KOSPI指数</b>报 2,412.37 点，下跌 28.9 点。半导体、汽车、金融三大权重方向普遍走弱，外资在盘前期货市场净卖出约 2,180 亿日元。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/#latest">查看开盘动态</a>
+        <a class="btn btn-ghost" href="/#deepth">读深度解析</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b class="down">-1.42%</b><span>日经225 开盘</span></div>
+        <div class="hstat"><b class="down">-1.18%</b><span>KOSPI 开盘</span></div>
+        <div class="hstat"><b class="down">-1.05%</b><span>KOSDAQ 开盘</span></div>
+        <div class="hstat"><b class="up">148.6</b><span>美元兑日元</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hv-top"><span>日经225 · 开盘 15 分钟</span><span>东京</span></div>
+      <div class="hv-quote"><strong>37,846.20</strong><em>-546.8 (-1.42%)</em></div>
+      <div class="hv-sub">昨收 38,393.02 · 今开 37,928.40 · 振幅 0.86%</div>
+      <svg class="hv-chart" viewBox="0 0 320 96" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="gdown" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ff9a8a" stop-opacity=".38"/>
+            <stop offset="100%" stop-color="#ff9a8a" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <line x1="0" y1="24" x2="320" y2="24" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+        <line x1="0" y1="52" x2="320" y2="52" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+        <line x1="0" y1="80" x2="320" y2="80" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+        <path d="M0,26 L26,30 L52,22 L78,34 L104,42 L130,38 L156,50 L182,58 L208,54 L234,66 L260,62 L286,74 L320,80 L320,96 L0,96 Z" fill="url(#gdown)"/>
+        <polyline points="0,26 26,30 52,22 78,34 104,42 130,38 156,50 182,58 208,54 234,66 260,62 286,74 320,80"
+          fill="none" stroke="#ff9a8a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="320" cy="80" r="3.4" fill="#ff9a8a"/>
+      </svg>
+      <div class="hv-rows">
+        <div class="hv-row"><span>韩国 KOSPI</span><b class="d">2,412.37　-1.18%</b></div>
+        <div class="hv-row"><span>韩国 KOSDAQ</span><b class="d">682.14　-1.05%</b></div>
+        <div class="hv-row"><span>东证 TOPIX</span><b class="d">2,648.90　-1.31%</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="portal">
+
+  <!-- 左频道索引 -->
+  <aside class="channels" aria-label="频道索引">
+    <h2>频道索引</h2>
+    <nav class="ch-list">
+      <a href="/#overview">市场概览 <i>01</i></a>
+      <a href="/#picks">精选条目 <i>02</i></a>
+      <a href="/#latest">最新动态 <i>03</i></a>
+      <a href="/#categories">分类入口 <i>04</i></a>
+      <a href="/#deepth">深度解析 <i>05</i></a>
+      <a href="/#guide">消费路径 <i>06</i></a>
+      <a href="/#faq">常见问答 <i>07</i></a>
+      <a href="/#comments">社区评论 <i>08</i></a>
+      <a href="/#news">相关资讯 <i>09</i></a>
+      <a href="/#related">相关推荐 <i>10</i></a>
+      <a href="/#layer">可信度分层 <i>11</i></a>
+    </nav>
+    <div class="ch-note">
+      <b>盘前要点</b>
+      美股隔夜三大指数收跌，纳指跌幅 1.34%，费城半导体指数回落 2.1%，对东京电子与 SK 海力士形成直接拖累。
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <!-- 01 主题领域概览 -->
+    <section class="section" id="overview" style="padding-top:22px">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Overview</span>
+          <h2>日韩股市开盘下跌：这个领域包含哪些具体方向</h2>
+        </div>
+      </div>
+      <div class="overview">
+        <p>“日韩股市开盘下跌”描述的是东京证券交易所与韩国交易所每个交易日 09:00（东京时间）与 09:00（首尔时间）开盘后一段时间的价格表现。它并非单一指标，而是一组可拆解的观察对象：<span class="hl">日经225指数</span>反映东京主板 225 只代表性个股的加权走势，<span class="hl">东证TOPIX</span>覆盖范围更广、更能体现日本内需与金融板块，<span class="hl">韩国KOSPI指数</span>以市值加权方式呈现首尔主板全貌，而<span class="hl">KOSDAQ</span>则聚焦中小型科技与生物医药企业。四条指数常常同向低开，但幅度差异往往透露资金真正的偏好。</p>
+        <p>开盘下跌的具体成因通常落在几个可追踪的维度上。第一是隔夜外溢：美股收盘、费城半导体指数、纳斯达克中国金龙指数会直接影响次日东京电子、爱德万测试、SK海力士、三星电子的开盘竞价。第二是汇率：美元兑日元逼近 150 关口时，出口权重股如丰田汽车、本田技研往往承压；韩元兑美元走弱则放大利差担忧。第三是外资期货流向：大阪交易所的日经225期货夜盘净头寸、首尔市场的外资现货净买卖，是判断低开属于情绪性还是趋势性的关键。第四是权重股自身事件，例如财报指引下修、分红除权、指数成分调整。</p>
+        <p>当前值得关注的具体内容有三类。其一是半导体链条：东京电子、迪思科、SK海力士、三星电子四家合计在两市权重中占比接近两成，任何一家开盘跌幅超过 2% 都会显著拖累指数。其二是汽车与电池：丰田、本田、现代汽车、LG新能源的开盘价差，往往与日元、韩元汇率形成镜像关系。其三是金融与内需：三菱UFJ、三井住友、KB金融在利率预期变化时表现分化，是判断低开是否会被快速修复的重要参照。</p>
+        <div class="keyfacts">
+          <div class="kf"><b class="d">-546.8</b><span>日经225 开盘点数变动</span></div>
+          <div class="kf"><b class="d">-28.9</b><span>KOSPI 开盘点数变动</span></div>
+          <div class="kf"><b>2,180 亿</b><span>外资日经期货净卖出（日元）</span></div>
+          <div class="kf"><b>148.62</b><span>美元兑日元 08:30 报价</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 精选内容推荐 -->
+    <section class="section" id="picks">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Picks</span>
+          <h2>开盘下跌中值得逐条看的九个条目</h2>
+        </div>
+        <a class="sec-link" href="/#latest">看全部动态 →</a>
+      </div>
+      <div class="card-grid" id="pickGrid">
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/nikkei225-open25/400/300" width="400" height="300" loading="lazy" alt="日经225指数开盘分时走势图">
+            <span class="c-badge">指数</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">日经225指数低开 1.42%</a></h3>
+            <div class="c-tags"><span class="tag">东京证券交易所</span><span class="tag">加权指数</span><span class="tag">开盘竞价</span></div>
+            <p class="c-desc">开盘 37,928.40 点后十五分钟内下探至 37,801 点，225 只成分股中 178 只低开，半导体设备与海运板块跌幅居前。</p>
+            <div class="c-meta"><span>更新 08:45</span><span class="neg">-1.42%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/kospi-open25/400/300" width="400" height="300" loading="lazy" alt="韩国KOSPI指数开盘行情面板">
+            <span class="c-badge">指数</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">韩国KOSPI指数开盘失守 2,420 点</a></h3>
+            <div class="c-tags"><span class="tag">首尔交易所</span><span class="tag">市值加权</span><span class="tag">外资净卖出</span></div>
+            <p class="c-desc">开盘 2,412.37 点，三星电子与 SK 海力士合计拖累指数约 15.6 点。外资在开盘三十分钟内现货净卖出 1,340 亿韩元。</p>
+            <div class="c-meta"><span>更新 08:47</span><span class="neg">-1.18%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/tokyo-electron25/400/300" width="400" height="300" loading="lazy" alt="东京电子开盘报价与半导体设备板块">
+            <span class="c-badge">权重股</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">东京电子低开 2.6%</a></h3>
+            <div class="c-tags"><span class="tag">半导体设备</span><span class="tag">日经225权重</span><span class="tag">费城半导体外溢</span></div>
+            <p class="c-desc">隔夜费城半导体指数回落 2.1%，东京电子开盘报 24,180 日元，单只个股拖累日经225约 62 点，是低开最大单一来源。</p>
+            <div class="c-meta"><span>更新 08:41</span><span class="neg">-2.61%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/sk-hynix25/400/300" width="400" height="300" loading="lazy" alt="SK海力士开盘股价与存储芯片板块">
+            <span class="c-badge">权重股</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">SK海力士开盘跌 3.1%</a></h3>
+            <div class="c-tags"><span class="tag">存储芯片</span><span class="tag">KOSPI权重</span><span class="tag">HBM 订单</span></div>
+            <p class="c-desc">开盘报 178,500 韩元，市场对明年一季度 HBM 合约价格谈判节奏存疑，机构在竞价阶段下调目标价至 21 万韩元。</p>
+            <div class="c-meta"><span>更新 08:39</span><span class="neg">-3.14%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/toyota-open25/400/300" width="400" height="300" loading="lazy" alt="丰田汽车开盘报价与日元汇率关系">
+            <span class="c-badge">权重股</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">丰田汽车低开 1.3%</a></h3>
+            <div class="c-tags"><span class="tag">汽车整车</span><span class="tag">日元汇率</span><span class="tag">出口权重</span></div>
+            <p class="c-desc">美元兑日元回落至 148.6，出口换汇收益预期收窄。开盘报 2,806 日元，成交量较前一日同期减少约一成。</p>
+            <div class="c-meta"><span>更新 08:43</span><span class="neg">-1.28%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/hyundai-motor25/400/300" width="400" height="300" loading="lazy" alt="现代汽车开盘表现与韩元汇率">
+            <span class="c-badge">权重股</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">现代汽车开盘跌 1.9%</a></h3>
+            <div class="c-tags"><span class="tag">汽车整车</span><span class="tag">韩元汇率</span><span class="tag">北美销量</span></div>
+            <p class="c-desc">韩元兑美元跌破 1,392 关口，进口零部件成本预期上升。开盘报 218,000 韩元，外资与机构同步净卖出。</p>
+            <div class="c-meta"><span>更新 08:44</span><span class="neg">-1.89%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/topix-bank25/400/300" width="400" height="300" loading="lazy" alt="东证银行板块指数与利率预期">
+            <span class="c-badge">板块</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">东证银行指数逆势微涨 0.2%</a></h3>
+            <div class="c-tags"><span class="tag">金融板块</span><span class="tag">利率预期</span><span class="tag">三菱UFJ</span></div>
+            <p class="c-desc">在日本央行委员讲话后，市场对 12 月加息的定价小幅回升，三菱UFJ、三井住友开盘翻红，成为低开中的防守方向。</p>
+            <div class="c-meta"><span>更新 08:48</span><span class="pos">+0.21%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/kosdaq-bio25/400/300" width="400" height="300" loading="lazy" alt="KOSDAQ生物医药板块开盘走势">
+            <span class="c-badge">板块</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">KOSDAQ 生物医药跌 1.7%</a></h3>
+            <div class="c-tags"><span class="tag">生物医药</span><span class="tag">KOSDAQ</span><span class="tag">中小盘</span></div>
+            <p class="c-desc">三星生物制剂、赛尔群开盘同步走弱，前期涨幅较大的 CDMO 方向出现获利了结，KOSDAQ 跌幅一度超过主板。</p>
+            <div class="c-meta"><span>更新 08:46</span><span class="neg">-1.71%</span></div>
+          </div>
+        </article>
+
+        <article class="c-card">
+          <div class="c-thumb">
+            <img src="https://picsum.photos/seed/jpy-krw25/400/300" width="400" height="300" loading="lazy" alt="美元兑日元与美元兑韩元汇率对照">
+            <span class="c-badge">汇率</span>
+          </div>
+          <div class="c-body">
+            <h3><a href="/#latest">日元与韩元同步承压</a></h3>
+            <div class="c-tags"><span class="tag">美元兑日元</span><span class="tag">美元兑韩元</span><span class="tag">利差</span></div>
+            <p class="c-desc">美元兑日元 148.62，美元兑韩元 1,392.4，两国货币在开盘前均小幅走弱，放大了外资对出口权重股的观望情绪。</p>
+            <div class="c-meta"><span>更新 08:30</span><span class="neg">汇率走弱</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 最新动态 -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Live</span>
+          <h2>11 月 25 日开盘动态（逐条更新）</h2>
+        </div>
+        <span class="sec-desc">按时间倒序排列，含指数、权重股、板块与汇率四类条目</span>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <span class="tl-time">08:52</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b><a href="/#picks">日经225跌幅扩大至 1.58%</a></b><p>开盘二十二分钟后指数报 37,786 点，机械与精密仪器板块加入下跌行列，成交额较昨日同期放大 8%。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:50</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b><a href="/#picks">三星电子开盘跌 2.2%，成交额居首</a></b><p>开盘报 71,800 韩元，单只个股拖累 KOSPI 约 9.4 点，开盘三十分钟成交额达 3,120 亿韩元。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:48</span><span class="tl-dot a"></span>
+          <div class="tl-main"><b><a href="/#picks">东证银行指数逆势翻红</a></b><p>三菱UFJ 开盘涨 0.4%，三井住友涨 0.2%，利率敏感型资金在低开中转向防守板块。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:47</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b><a href="/#picks">KOSPI 失守 2,420 点整数关口</a></b><p>开盘 2,412.37 点，外资现货净卖出 1,340 亿韩元，机构净买入 620 亿韩元形成部分对冲。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:45</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b>日经225开盘竞价完成，178 只成分股低开</b><p>低开个股占比 79.1%，其中半导体设备三只合计拖累指数约 108 点。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:44</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b>现代汽车开盘跌 1.9%</b><p>韩元兑美元跌破 1,392，进口零部件成本担忧压制整车板块，起亚同步低开 1.6%。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:43</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b>丰田汽车低开 1.3%</b><p>美元兑日元回落至 148.6，出口换汇收益预期收窄，成交量较昨日同期减少约一成。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:41</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b>东京电子低开 2.6%，为日经225最大拖累</b><p>隔夜费城半导体指数回落 2.1%，设备四巨头开盘全部走弱。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:39</span><span class="tl-dot d"></span>
+          <div class="tl-main"><b>SK海力士开盘跌 3.1%</b><p>机构下调目标价至 21 万韩元，HBM 合约价格谈判节奏成为盘前讨论焦点。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:35</span><span class="tl-dot"></span>
+          <div class="tl-main"><b>大阪交易所日经225期货夜盘收跌 1.36%</b><p>夜盘净卖出约 2,180 亿日元，为开盘低开提供主要定价参考。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:30</span><span class="tl-dot"></span>
+          <div class="tl-main"><b>美元兑日元 148.62，美元兑韩元 1,392.4</b><p>两国货币开盘前同步小幅走弱，利差交易头寸调整仍在延续。</p></div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-time">08:12</span><span class="tl-dot"></span>
+          <div class="tl-main"><b>盘前：美股三大指数收跌，纳指跌 1.34%</b><p>费城半导体指数回落 2.1%，为东京与首尔开盘定下偏弱基调。</p></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 04 分类入口 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Channels</span>
+          <h2>按方向筛选开盘条目</h2>
+        </div>
+        <span class="sec-desc">点击分类可即时筛选下方条目，不改变页面结构</span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="分类筛选">
+        <span class="lab">筛选：</span>
+        <button class="fbtn" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="fbtn" type="button" data-cat="指数" aria-pressed="false">指数</button>
+        <button class="fbtn" type="button" data-cat="半导体" aria-pressed="false">半导体</button>
+        <button class="fbtn" type="button" data-cat="汽车" aria-pressed="false">汽车</button>
+        <button class="fbtn" type="button" data-cat="金融" aria-pressed="false">金融</button>
+        <button class="fbtn" type="button" data-cat="生物医药" aria-pressed="false">生物医药</button>
+        <button class="fbtn" type="button" data-cat="汇率" aria-pressed="false">汇率</button>
+      </div>
+
+      <div class="cat-grid">
+        <a class="cat" href="/#latest"><b>日经225成分股</b><span>225 只权重个股开盘价与拖累点数</span><em>178 只今日低开</em></a>
+        <a class="cat" href="/#latest"><b>KOSPI权重股</b><span>三星电子、SK海力士、现代汽车等</span><em>合计拖累 25.1 点</em></a>
+        <a class="cat" href="/#latest"><b>半导体设备</b><span>东京电子、迪思科、爱德万测试</span><em>板块跌 2.8%</em></a>
+        <a class="cat" href="/#latest"><b>汽车整车</b><span>丰田、本田、现代、起亚</span><em>板块跌 1.5%</em></a>
+        <a class="cat" href="/#latest"><b>金融与银行</b><span>三菱UFJ、三井住友、KB金融</span><em>逆势 +0.2%</em></a>
+        <a class="cat" href="/#latest"><b>KOSDAQ中小盘</b><span>生物医药与二次电池方向</span><em>跌 1.05%</em></a>
+        <a class="cat" href="/#latest"><b>汇率与外资流向</b><span>美元兑日元、美元兑韩元、期货净头寸</span><em>外资净卖出 2,180 亿日元</em></a>
+        <a class="cat" href="/#latest"><b>东证TOPIX板块</b><span>33 个行业分类开盘涨跌分布</span><em>28 个行业下跌</em></a>
+      </div>
+
+      <div class="filter-empty" id="filterEmpty">当前分类下暂无匹配条目，可切换“全部”查看完整开盘动态。</div>
+    </section>
+
+    <!-- 05 深度解析 -->
+    <section class="section" id="deepth">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Analysis</span>
+          <h2>深度解析：日韩同步低开时，怎么读差异</h2>
+        </div>
+      </div>
+      <div class="deepth">
+        <h3>一、同向低开不等于同一原因</h3>
+        <p>东京与首尔在同一个早晨低开，最容易被误读为“亚太风险偏好同步下降”。但把成分股拆开看，两市的下跌来源差异明显。日经225的低开主要由半导体设备与精密仪器贡献，东京电子、迪思科、爱德万测试三只合计拖累指数超过 100 点；而 KOSPI 的下跌更集中于存储芯片与整车，三星电子、SK海力士、现代汽车三只合计拖累约 25 点。前者是设备资本开支预期的外溢，后者是存储价格与汇率的双重压制。</p>
+        <p>因此判断低开性质时，第一步不是看指数跌幅，而是看<b>拖累点数的集中度</b>。若前三大拖累个股合计贡献超过指数跌幅的一半，说明这是权重股事件驱动的低开，修复速度通常取决于该个股的消息面；若下跌分散在三十个以上行业，则更可能是系统性风险偏好变化，修复需要更长时间。</p>
+
+        <h3>二、四条指数的观察分工</h3>
+        <p>把日经225、东证TOPIX、KOSPI、KOSDAQ放在一起，能形成一组互相校验的读数。它们的编制方式与成分结构决定了各自擅长回答不同问题：</p>
+        <div class="compare">
+          <div class="ch">指数</div><div class="ch">更适合回答的问题</div>
+          <div class="cv">日经225</div><div class="cv">出口与科技权重股的即时情绪，对隔夜美股反应最快</div>
+          <div class="cv">东证TOPIX</div><div class="cv">日本内需、金融与中小盘的整体广度，行业分布更均衡</div>
+          <div class="cv">KOSPI</div><div class="cv">韩国大市值企业的外资流向，存储与整车权重突出</div>
+          <div class="cv">KOSDAQ</div><div class="cv">中小型成长股的投机情绪，生物医药与二次电池占比高</div>
+        </div>
+        <p>今日的读数是：日经225跌幅 1.42%，东证TOPIX跌幅 1.31%，两者接近，说明下跌并非只由少数超大盘股造成；KOSPI跌幅 1.18%，KOSDAQ跌幅 1.05%，后者跌幅更小，反而说明中小盘并未出现恐慌性抛售。这组结构提示低开更接近“权重股承压”而非“全面风险释放”。</p>
+
+        <h3>三、汇率是日韩两市的共同分母</h3>
+        <p>日元与韩元在同一个早晨走弱，会同时改变两类资产的定价逻辑。对日本出口企业而言，日元贬值通常抬升换汇收益，但当日元<b>升值</b>时，丰田、本田、索尼的盈利预期会被下修；对韩国企业而言，韩元贬值会推高进口原材料与美元债务成本，压制现代汽车、LG新能源的利润率。两国的汇率方向一致时，市场往往先交易“外资是否撤离”，而不是逐家计算汇兑损益。</p>
+        <ul>
+          <li><b>美元兑日元 148.62：</b>处于近三个月区间中位，尚未触发出口企业下调全年指引的阈值，但已足以让开盘竞价偏向谨慎。</li>
+          <li><b>美元兑韩元 1,392.4：</b>突破 1,390 后，外资在 KOSPI 的现货净卖出明显放大，开盘三十分钟达 1,340 亿韩元。</li>
+          <li><b>两国汇率同向：</b>通常对应美元整体走强，此时亚太股市低开的概率显著高于单一市场事件驱动的低开。</li>
+        </ul>
+
+        <h3>四、开盘三十分钟的三个观察点</h3>
+        <p>低开之后的走向，往往在开盘三十分钟内出现可辨识的信号。以下三个观察点按重要性排列：</p>
+        <ul>
+          <li><b>回补缺口的速度：</b>若日经225在 09:30 前回补开盘缺口的一半以上，说明低开属于情绪性；若持续在开盘价下方横盘，则更可能是趋势性调整。</li>
+          <li><b>成交额与跌幅是否匹配：</b>跌幅扩大但成交额萎缩，通常意味着卖压有限；跌幅扩大且成交额同步放大，才需要警惕。</li>
+          <li><b>防守板块是否接力：</b>今日东证银行指数逆势翻红，若金融与内需板块持续吸金，指数下行空间会被压缩。</li>
+        </ul>
+        <p class="pullquote">把“开盘下跌”当成一个结论是危险的；把它当成一组可以拆解的读数——拖累集中度、指数广度、汇率方向、成交匹配度——才更接近可用的判断。</p>
+
+        <h3>五、容易混淆的两组概念</h3>
+        <p>第一组是“开盘下跌”与“全天收跌”。开盘价由集合竞价决定，反映的是隔夜信息与盘前挂单的瞬时平衡，日内完全可能被修复；而收盘价包含全天资金博弈，两者统计意义不同。第二组是“指数下跌”与“成分股普跌”。今日日经225有 178 只成分股低开，占比 79.1%，但仍有 47 只高开或平开，其中就包括三菱UFJ、三井住友等金融股。把指数跌幅直接等同于“所有股票都在跌”，会错过结构性的防守方向。</p>
+      </div>
+    </section>
+
+    <!-- 06 消费路径 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Guide</span>
+          <h2>开盘信息的阅读顺序与取舍</h2>
+        </div>
+        <span class="sec-desc">面向刚开始跟踪日韩市场的读者，按信息价值排序</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>先看隔夜外溢，再看本地消息</h3>
+            <p>开盘前最有解释力的信息是<b>美股收盘与费城半导体指数</b>。今日纳指跌 1.34%、费城半导体跌 2.1%，已经足以解释东京电子与 SK海力士的低开。先确认外溢方向，再去看本地财报或政策消息，能避免把外溢误判为个股基本面变化。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>用拖累点数而不是涨跌幅排序</h3>
+            <p>同样跌 2%，对指数的影响可能相差十倍。判断“谁在拖累指数”时，优先看<b>拖累点数</b>：东京电子拖累日经225约 62 点，SK海力士拖累 KOSPI 约 7.8 点。按点数排序，才能找到真正的定价核心。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>区分情绪性低开与趋势性低开</h3>
+            <p>看三个指标：开盘缺口是否在半小时内回补一半、成交额是否同步放大、防守板块是否接力。三项中两项偏正面，更可能是情绪性；三项均偏负面，则应按趋势性调整对待，拉长观察周期到三到五个交易日。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>同类条目之间怎么比较</h3>
+            <p>比较两只半导体权重股时，先比<b>收入结构</b>（设备 vs 存储）、再比<b>汇率敏感度</b>、最后比<b>指数权重</b>。东京电子是设备端、受益于资本开支周期；SK海力士是存储端、受合约价格驱动。二者同跌但驱动不同，不宜用同一套逻辑推断后续走势。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>什么时候可以跳过细节</h3>
+            <p>若当日低开幅度小于 0.5%、拖累集中度低于三成、汇率波动小于 0.3%，通常属于常规波动，不必逐条阅读成分股。把时间留给跌幅超过 1%、且伴随汇率异动的交易日，信息密度更高。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">FAQ</span>
+          <h2>关于日韩股市开盘的常见问题</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日经225和东证TOPIX有什么区别，看哪个更准？</summary>
+          <div class="ans">日经225是<b>价格加权</b>指数，高价股影响更大，对东京电子、发那科这类高价权重股敏感；东证TOPIX是<b>市值加权</b>，覆盖约 2,000 只个股，行业分布更均衡。判断“市场整体是否走弱”看 TOPIX 更准，判断“科技出口股情绪”看日经225更直接。</div>
+        </details>
+        <details>
+          <summary>KOSPI和KOSDAQ的下跌幅度经常不一样，原因是什么？</summary>
+          <div class="ans">KOSPI以三星电子、SK海力士等大市值企业为主，外资参与度高，对汇率与全球资金流向敏感；KOSDAQ以中小型生物医药、二次电池、游戏公司为主，更多受本地题材与散户情绪驱动。今日 KOSPI 跌 1.18%、KOSDAQ 跌 1.05%，说明外资主导的权重股承压更明显。</div>
+        </details>
+        <details>
+          <summary>第一次跟踪日韩开盘，从哪些条目开始看比较好？</summary>
+          <div class="ans">建议按顺序看四项：<b>隔夜美股与费城半导体指数</b>、<b>日经225与KOSPI的开盘点数</b>、<b>前三大拖累个股</b>、<b>美元兑日元与美元兑韩元</b>。这四项能覆盖大部分低开成因，之后再按兴趣深入半导体设备、汽车整车或金融板块。</div>
+        </details>
+        <details>
+          <summary>开盘下跌后，一般多久能判断是情绪性还是趋势性？</summary>
+          <div class="ans">多数情况下，<b>开盘后 30 分钟</b>就能得到初步信号：缺口回补比例、成交额是否放大、防守板块是否接力。若三项均未改善，通常需要观察 3 到 5 个交易日，看指数能否重新站上开盘价上方，再判断是否属于趋势性调整。</div>
+        </details>
+        <details>
+          <summary>日元贬值对日本股市到底是利好还是利空？</summary>
+          <div class="ans">对<b>出口权重股</b>如丰田、本田、索尼，日元贬值通常抬升换汇收益，偏利好；对<b>内需与进口企业</b>，日元贬值推高成本，偏利空。因此不能笼统说贬值利好股市，要看指数成分结构与当日领涨领跌板块。今日日元小幅走强，出口股承压，正是这一逻辑的体现。</div>
+        </details>
+        <details>
+          <summary>韩国综合股价指数的评判标准通常看哪些指标？</summary>
+          <div class="ans">常用四类：<b>指数点位与涨跌幅</b>、<b>外资与机构净买卖</b>、<b>权重股拖累点数</b>、<b>韩元汇率</b>。此外还看成交额与上涨家数占比。今日 KOSPI 开盘 2,412.37 点，外资净卖出 1,340 亿韩元，权重股拖累约 25 点，三项均偏弱。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 08 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Community</span>
+          <h2>社区里关于这次低开的讨论</h2>
+        </div>
+        <span class="sec-desc">共 16 条，按发布时间排列</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="cmt-top"><span class="avatar">林</span><b>林间看盘</b><time>08:53</time></div><p>东京电子一只就拖了 62 点，这低开基本是半导体设备单方面砸出来的，金融还在涨，结构不算太差。</p><div class="cmt-foot">回复 3 · 赞 21</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar o">首</span><b>首尔夜灯</b><time>08:51</time></div><p>SK海力士跌 3% 有点超预期，HBM 合约价的消息还没落地，机构先下调目标价，感觉有点抢跑。</p><div class="cmt-foot">回复 5 · 赞 18</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar g">汇</span><b>汇率搬运工</b><time>08:49</time></div><p>韩元跌破 1,392 才是关键，外资现货净卖出 1,340 亿韩元不是小数目，光看指数跌幅会漏掉这条。</p><div class="cmt-foot">回复 2 · 赞 14</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar d">丰</span><b>丰田老车主</b><time>08:46</time></div><p>美元兑日元回到 148.6，丰田只跌 1.3%，比我预想的抗跌，出口换汇那块市场好像还没完全定价。</p><div class="cmt-foot">回复 1 · 赞 9</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar r">K</span><b>KOSPI观察</b><time>08:44</time></div><p>现代汽车跌 1.9%，起亚跌 1.6%，整车板块今天是真弱。韩元再贬下去，四季度利润指引可能要动。</p><div class="cmt-foot">回复 4 · 赞 12</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar">半</span><b>半导体搬砖</b><time>08:42</time></div><p>费半跌 2.1%，东京电子低开 2.6%，这个映射关系挺标准的。迪思科和爱德万也都在 2% 以上，设备四巨头全趴。</p><div class="cmt-foot">回复 0 · 赞 17</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar o">银</span><b>银座喝茶</b><time>08:40</time></div><p>东证银行逆势翻红这点值得记一下，日本央行委员讲话后加息预期又回来了一点，金融是今天唯一的防守位。</p><div class="cmt-foot">回复 3 · 赞 15</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar g">盘</span><b>盘前十分钟</b><time>08:38</time></div><p>夜盘期货收跌 1.36%，开盘 1.42%，基本兑现了，没有额外恐慌。这种低开反而是可预期的。</p><div class="cmt-foot">回复 1 · 赞 8</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar d">生</span><b>生物医药迷</b><time>08:36</time></div><p>KOSDAQ 生物医药跌 1.7%，三星生物和赛尔群都在跌，前期涨太多了，这波获利了结不意外。</p><div class="cmt-foot">回复 2 · 赞 6</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar r">跨</span><b>跨境小散</b><time>08:34</time></div><p>作为一个刚看日韩盘的人，这篇把四条指数的分工讲清楚了。之前一直以为日经跌就是全市场跌。</p><div class="cmt-foot">回复 0 · 赞 11</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar">三</span><b>三星不三星</b><time>08:32</time></div><p>三星电子开盘跌 2.2%，成交额 3,120 亿韩元，量能不算特别大，说明抛压集中在开盘那几分钟。</p><div class="cmt-foot">回复 1 · 赞 7</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar o">中</span><b>中环早班</b><time>08:30</time></div><p>纳指跌 1.34% 这个幅度，亚太低开是必然的。关键还是看 09:30 能不能收回一半缺口。</p><div class="cmt-foot">回复 2 · 赞 10</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar g">东</span><b>东京小职员</b><time>08:28</time></div><p>TOPIX 跌 1.31%，日经跌 1.42%，两个差不多，说明不是只有高价股在跌，内需板块也有压力。</p><div class="cmt-foot">回复 0 · 赞 5</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar d">新</span><b>新能源笔记</b><time>08:26</time></div><p>LG新能源今天开盘没怎么跌，二次电池这条线好像跟整车脱钩了，值得单独跟一下。</p><div class="cmt-foot">回复 3 · 赞 4</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar r">谨</span><b>谨慎派老周</b><time>08:24</time></div><p>一般这种权重股集中拖累的低开，我不太急着下结论。等成交额出来再说，量不放大就是情绪。</p><div class="cmt-foot">回复 2 · 赞 13</div></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar">记</span><b>记录每一天</b><time>08:21</time></div><p>把 178 只低开这个数字记住，占比 79%，剩下 47 只高开或平开，说明还是有资金在挑方向。</p><div class="cmt-foot">回复 1 · 赞 6</div></div>
+      </div>
+    </section>
+
+    <!-- 09 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">News</span>
+          <h2>近期日韩市场具体动态</h2>
+        </div>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/nikkei-adjust18/600/400" width="600" height="400" loading="lazy" alt="日经225指数成分股权重调整公告"></div>
+          <div>
+            <h3><a href="/#news">日经225宣布 12 月成分股权重微调，两只精密仪器股纳入</a></h3>
+            <p>指数编制方公布定期调整结果，纳入两只精密仪器与一只半导体材料个股，调整将于 12 月第二个周五收盘后生效，被动资金预计带来约 420 亿日元买盘。</p>
+            <time>2026-11-21</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/kospi-foreign15/600/400" width="600" height="400" loading="lazy" alt="外资在KOSPI的月度净买卖数据"></div>
+          <div>
+            <h3><a href="/#news">11 月外资在 KOSPI 净卖出累计 3.2 万亿韩元</a></h3>
+            <p>韩国交易所统计显示，本月外资在主板净卖出规模已达 3.2 万亿韩元，集中于存储芯片与整车板块，金融与通信成为少数净买入方向。</p>
+            <time>2026-11-19</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/boj-speech12/600/400" width="600" height="400" loading="lazy" alt="日本央行委员讲话与利率预期"></div>
+          <div>
+            <h3><a href="/#news">日本央行委员讲话后，12 月加息定价回升至 38%</a></h3>
+            <p>隔夜指数互换市场显示，交易员对 12 月加息的定价从 29% 回升至 38%，东证银行指数在 11 月 24 日、25 日连续两个交易日跑赢大盘。</p>
+            <time>2026-11-24</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/hbm-contract22/600/400" width="600" height="400" loading="lazy" alt="HBM 合约价格谈判与存储芯片板块"></div>
+          <div>
+            <h3><a href="/#news">HBM 明年一季度合约价谈判进入尾声，市场预期涨幅收窄</a></h3>
+            <p>供应链消息称，主要买方对涨幅的接受区间低于此前预期，存储芯片板块在 11 月 24 日至 25 日连续承压，SK海力士两日累计回落 4.6%。</p>
+            <time>2026-11-24</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/kosdaq-bio29/600/400" width="600" height="400" loading="lazy" alt="KOSDAQ 生物医药板块资金流向"></div>
+          <div>
+            <h3><a href="/#news">KOSDAQ 生物医药板块 11 月累计上涨 6.8% 后出现回吐</a></h3>
+            <p>三星生物制剂、赛尔群在 11 月前三周领涨 KOSDAQ，累计涨幅分别为 8.2% 与 6.4%，11 月 25 日开盘双双回落，板块获利了结压力显现。</p>
+            <time>2026-11-25</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/jpy-level31/600/400" width="600" height="400" loading="lazy" alt="美元兑日元汇率区间与出口企业指引"></div>
+          <div>
+            <h3><a href="/#news">美元兑日元三周来首次回落至 148 区间</a></h3>
+            <p>汇率自 11 月初的 151 附近回落，丰田、本田等出口企业此前假设的全年汇率基准为 145，当前水平仍高于基准，但换汇收益预期已较月初收窄。</p>
+            <time>2026-11-24</time>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Related</span>
+          <h2>延伸阅读方向</h2>
+        </div>
+        <span class="sec-desc">与开盘下跌相关、但角度不同的具体方向</span>
+      </div>
+      <div class="tag-index">
+        <a href="/#deepth">日经225价格加权机制 <em>指数编制</em></a>
+        <a href="/#deepth">东证TOPIX行业广度 <em>板块分布</em></a>
+        <a href="/#guide">外资期货净头寸读法 <em>资金流向</em></a>
+        <a href="/#picks">东京电子资本开支周期 <em>半导体设备</em></a>
+        <a href="/#picks">SK海力士HBM合约价 <em>存储芯片</em></a>
+        <a href="/#picks">现代汽车北美销量 <em>整车出口</em></a>
+        <a href="/#faq">日元贬值与出口股关系 <em>汇率传导</em></a>
+        <a href="/#layer">盘中修复与趋势调整 <em>判断方法</em></a>
+      </div>
+    </section>
+
+    <!-- 11 可信度分层 -->
+    <section class="section" id="layer">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Layers</span>
+          <h2>开盘信息的可信度分层</h2>
+        </div>
+        <span class="sec-desc">按数据来源与可验证程度分成三层，便于快速取舍</span>
+      </div>
+      <div class="layer">
+        <div class="layer-card">
+          <span class="lv">第一层 · 可核验</span>
+          <h3>交易所与官方统计</h3>
+          <p>开盘价、涨跌幅、成交额、外资净买卖、汇率中间价，均可由交易所与央行公开数据逐项核对。</p>
+          <ul>
+            <li>日经225 开盘 37,928.40</li>
+            <li>KOSPI 开盘 2,412.37</li>
+            <li>外资现货净卖出 1,340 亿韩元</li>
+          </ul>
+        </div>
+        <div class="layer-card l2">
+          <span class="lv">第二层 · 有依据</span>
+          <h3>机构测算与目标价</h3>
+          <p>拖累点数、目标价调整、加息概率定价，来自券商与利率市场的测算，有方法可循但存在假设差异。</p>
+          <ul>
+            <li>东京电子拖累日经225约 62 点</li>
+            <li>SK海力士目标价下调至 21 万韩元</li>
+            <li>12 月加息定价 38%</li>
+          </ul>
+        </div>
+        <div class="layer-card l3">
+          <span class="lv">第三层 · 待确认</span>
+          <h3>供应链与市场传闻</h3>
+          <p>HBM 合约价谈判区间、成分股调整的被动资金规模，属于消息面信息，需等待官方公告确认。</p>
+          <ul>
+            <li>HBM 一季度合约涨幅收窄</li>
+            <li>指数调整带来 420 亿日元买盘</li>
+            <li>整车四季度指引可能下修</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="aside" aria-label="辅助栏">
+    <div class="card-panel">
+      <h3>开盘跌幅榜</h3>
+      <ol class="rank-list">
+        <li><span class="no">1</span><a href="/#picks">SK海力士</a><span class="pct">-3.14%</span></li>
+        <li><span class="no">2</span><a href="/#picks">东京电子</a><span class="pct">-2.61%</span></li>
+        <li><span class="no">3</span><a href="/#picks">三星电子</a><span class="pct">-2.20%</span></li>
+        <li><span class="no">4</span><a href="/#picks">现代汽车</a><span class="pct">-1.89%</span></li>
+        <li><span class="no">5</span><a href="/#picks">迪思科</a><span class="pct">-2.34%</span></li>
+        <li><span class="no">6</span><a href="/#picks">起亚</a><span class="pct">-1.62%</span></li>
+        <li><span class="no">7</span><a href="/#picks">丰田汽车</a><span class="pct">-1.28%</span></li>
+        <li><span class="no">8</span><a href="/#picks">赛尔群</a><span class="pct">-2.05%</span></li>
+      </ol>
+    </div>
+    <div class="card-panel">
+      <h3>盘中观察点</h3>
+      <ul class="mini-list">
+        <li>09:00 东京开盘缺口回补比例<time>今日缺口 82 点</time></li>
+        <li>09:30 首尔外资现货净买卖<time>前 30 分钟 -1,340 亿韩元</time></li>
+        <li>东证银行指数能否守住涨幅<time>当前 +0.21%</time></li>
+        <li>美元兑日元是否跌破 148<time>当前 148.62</time></li>
+      </ul>
+    </div>
+    <div class="card-panel">
+      <h3>今日关键数据</h3>
+      <ul class="mini-list">
+        <li>日经225 成交额<time>1.24 万亿日元（开盘 30 分钟）</time></li>
+        <li>KOSPI 上涨家数占比<time>18.6%</time></li>
+        <li>东证33行业下跌数<time>28 个</time></li>
+        <li>KOSDAQ 外资净卖出<time>410 亿韩元</time></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="品牌图形：双市场折线标志">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="#1667b8"/>
+            <path d="M7 27h9v-8H7z" fill="#0b3a6f" opacity=".9"/>
+            <path d="M7 31h9v-2H7z" fill="#c8963e"/>
+            <polyline points="19,23 24,17 28,21 34,12" fill="none" stroke="#8fe0b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="34" cy="12" r="2.6" fill="#ff9a8a"/>
+          </svg>
+          <span class="brand-name">日韩股市开盘下跌</span>
+        </div>
+        <p class="foot-desc">跟踪东京与首尔两大市场开盘表现，拆解日经225、东证TOPIX、KOSPI、KOSDAQ 四条指数的拖累结构、汇率传导与外资流向。</p>
+      </div>
+      <div class="foot-col">
+        <h4>指数条目</h4>
+        <ul>
+          <li><a href="/#picks">日经225开盘</a></li>
+          <li><a href="/#picks">东证TOPIX板块</a></li>
+          <li><a href="/#picks">KOSPI权重股</a></li>
+          <li><a href="/#picks">KOSDAQ中小盘</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>解析与指南</h4>
+        <ul>
+          <li><a href="/#deepth">低开成因拆解</a></li>
+          <li><a href="/#guide">阅读顺序建议</a></li>
+          <li><a href="/#faq">常见问答</a></li>
+          <li><a href="/#layer">可信度分层</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区与资讯</h4>
+        <ul>
+          <li><a href="/#comments">社区讨论</a></li>
+          <li><a href="/#news">近期动态</a></li>
+          <li><a href="/#related">延伸方向</a></li>
+          <li><a href="/#latest">开盘逐条更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="disc">数据说明：指数点位、涨跌幅、成交额与汇率均以 2026 年 11 月 25 日开盘时段公开报价为示例口径；拖累点数、目标价与概率定价为机构测算，存在假设差异。全部内容仅作信息整理，不构成投资建议。</p>
+      <p>© 2026 日韩股市开盘下跌 · 内容整理与社区维护</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 菜单 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+    });
+  }
+
+  /* 分类筛选：作用于精选卡片 */
+  var grid=document.getElementById('pickGrid');
+  var empty=document.getElementById('filterEmpty');
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var cards=grid?Array.prototype.slice.call(grid.querySelectorAll('.c-card')):[];
+
+  function catOf(card){
+    var badge=card.querySelector('.c-badge');
+    var tags=Array.prototype.map.call(card.querySelectorAll('.tag'),function(t){return t.textContent;});
+    var b=badge?badge.textContent:'';
+    var all=[b].concat(tags).join(' ');
+    if(/汇率|日元|韩元/.test(all)&&/汇率/.test(b)) return '汇率';
+    if(/半导体|存储|设备/.test(all)) return '半导体';
+    if(/汽车|整车/.test(all)) return '汽车';
+    if(/金融|银行/.test(all)) return '金融';
+    if(/生物|医药/.test(all)) return '生物医药';
+    if(/指数/.test(b)) return '指数';
+    return '其他';
+  }
+
+  function apply(cat){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all')||(catOf(c)===cat);
+      c.classList.toggle('is-hidden',!ok);
+      if(ok)shown++;
+    });
+    if(empty)empty.classList.toggle('on',shown===0);
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      apply(b.dataset.cat);
+    });
+  });
+
+  /* 站内搜索：匹配标题、标签、摘要 */
+  var q=document.getElementById('q');
+  var qbtn=document.getElementById('qbtn');
+
+  function search(){
+    var kw=(q&&q.value||'').trim().toLowerCase();
+    if(!kw){apply('all');btns.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.cat==='all'?'true':'false');});return;}
+    var shown=0;
+    cards.forEach(function(c){
+      var txt=(c.textContent||'').toLowerCase();
+      var ok=txt.indexOf(kw)>-1;
+      c.classList.toggle('is-hidden',!ok);
+      if(ok)shown++;
+    });
+    if(empty){
+      empty.classList.toggle('on',shown===0);
+      empty.textContent=shown===0?'没有找到与“'+kw+'”匹配的开盘条目，试试“日经225”“SK海力士”“韩元”等关键词。':'当前分类下暂无匹配条目，可切换“全部”查看完整开盘动态。';
+    }
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+  }
+
+  if(qbtn)qbtn.addEventListener('click',search);
+  if(q)q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();search();}});
+  if(q)q.addEventListener('input',function(){if(!q.value.trim())search();});
+})();
+</script>
+</body>
+              </html>
